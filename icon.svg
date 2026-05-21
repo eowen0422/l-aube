@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1C1612"/>
+      <stop offset="100%" stop-color="#0A0805"/>
+    </radialGradient>
+  </defs>
+  <rect width="180" height="180" fill="url(#bg)"/>
+  <!-- horizon -->
+  <line x1="40" y1="112" x2="140" y2="112" stroke="#C9A878" stroke-width="1.5" opacity="0.55"/>
+  <!-- rising half-sun -->
+  <path d="M 64 112 A 26 26 0 0 1 116 112" fill="none" stroke="#C9A878" stroke-width="2" opacity="0.95"/>
+  <!-- short rays -->
+  <line x1="90" y1="64" x2="90" y2="56" stroke="#C9A878" stroke-width="1.5" opacity="0.7"/>
+  <line x1="61" y1="74" x2="56" y2="68" stroke="#C9A878" stroke-width="1.5" opacity="0.55"/>
+  <line x1="119" y1="74" x2="124" y2="68" stroke="#C9A878" stroke-width="1.5" opacity="0.55"/>
+  <line x1="48" y1="95" x2="41" y2="92" stroke="#C9A878" stroke-width="1.5" opacity="0.4"/>
+  <line x1="132" y1="95" x2="139" y2="92" stroke="#C9A878" stroke-width="1.5" opacity="0.4"/>
+</svg>
